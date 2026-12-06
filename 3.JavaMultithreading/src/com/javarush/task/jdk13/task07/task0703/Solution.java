@@ -15,7 +15,8 @@ public class Solution {
         Connection connection = DriverManager.getConnection(url, user, possword);
         Statement statement = connection.createStatement();
         ResultSet resultSet = statement.executeQuery(request);
-        int columnCount = resultSet.getMetaData().getColumnCount();
+        ResultSetMetaData metaData = resultSet.getMetaData();
+        int columnCount = metaData.getColumnCount();
 
         while (resultSet.next()) {
             int count =1;

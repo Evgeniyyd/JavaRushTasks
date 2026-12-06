@@ -18,7 +18,6 @@ public class Solution {
         ResultSet resultSet = statement.executeQuery(sql);
         while (resultSet.next()){
             String string = resultSet.getString(4);
-
             System.out.println(string);
         }
         System.out.println();
